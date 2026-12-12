@@ -1,0 +1,13 @@
+[project]
+name = "pycomet"
+version = "1.0.0"
+description = "PyComet — a small PyQt5 Python IDE with a GLM-powered assistant"
+requires-python = ">=3.9"
+dependencies = ["PyQt5>=5.15", "requests>=2.31", "pycryptodome>=3.19"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pycomet"]

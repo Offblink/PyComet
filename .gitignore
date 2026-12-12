@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+comet_config.json
+_smoke.py
+.idea/
+.vscode/
